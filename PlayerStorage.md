@@ -10,7 +10,7 @@ As the name, Most of work related to IO will be done in off Main-Thread
 * Player Data will automatically be loaded on **Async Pre-Login**, By blocking `Mojang Authentication Thread`, we can ensure that Plugins doesn't know the Player, and still being Async
 * Player Data Save will be done in `Async Thread Pool`, You can choose either ``Save on Modification`` or ``Save on Quit``, It's depend on how you want your system to works.
 
-### Creating Thread Player Storage
+### Creating Storage
 ```java
 import org.bukkit.entity.Player;
 import org.fairy.bean.Service;
