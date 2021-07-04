@@ -3,7 +3,7 @@
 It is design to be used with Repository Storage system, Currently there is only 1 implementations
 
 * [``ThreadedPlayerStorage``](https://github.com/FairyProject/fairy/wiki/PlayerStorage#creating-thread-player-storage)
-* [``Usage``]()
+* [``Usage``](https://github.com/FairyProject/fairy/wiki/PlayerStorage#usage)
 
 ## ThreadedPlayerStorage
 As the name, Most of work related to IO will be done in off Main-Thread
