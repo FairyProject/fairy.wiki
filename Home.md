@@ -11,4 +11,4 @@ Some parts are not fully completed or optimized, And wiki isn't fully finished y
 If you would like to contribute in this project, We would be very appreciated!
 
 ## Resources
-- JavaDocs (Incoming)
+- `JavaDocs` - *Upcoming*
