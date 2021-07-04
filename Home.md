@@ -12,7 +12,7 @@ If you would like to contribute in this project, We would be very appreciated!
 
 ## Resources
 - `JavaDocs` - *Upcoming*
-- `Project Structure` - *Upcoming*
+- [`Project Structure`](https://github.com/FairyProject/fairy/wiki/Project-Structure) - The quick introduction for Project Structure
 
 ## Modules
 - `Localization` - *Upcoming* Fairy built-in Localization module for you to support multi-language without code a system yourself.
