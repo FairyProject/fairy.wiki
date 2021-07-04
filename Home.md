@@ -1,0 +1,14 @@
+## Introduction
+Fairy is a framework that optimized for cross-platform and Large Structure Java application / plugins
+
+It was originally named [Imanity Framework](https://github.com/FairyProject/ImanityFramework) and renamed to Fairy since 2021/4/July
+
+## Notes
+Fairy is currently in a very early state
+
+Some parts are not fully completed or optimized, And wiki isn't fully finished yet
+
+If you would like to contribute in this project, We would be very appreciated!
+
+## Resources
+- JavaDocs (Incoming)
