@@ -78,7 +78,7 @@ public class MyPlayerStorage extends ThreadedPlayerStorage<MyData> {
      */
     @Override
     protected void onLoadedAsync(UUID uuid, String name, MyData myData) {
-        // For example, i want to calculate KDR here since it's unnecessary to be done in main thread
+        // For example, i want to calculate Player's Rank here since it's unnecessary to be done in main thread
         myData.calculateRank();
     }
 
