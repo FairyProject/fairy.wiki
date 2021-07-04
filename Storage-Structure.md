@@ -2,7 +2,7 @@ Fairy has built-in a very powerful tool for Storage/Database
 
 It all based of the Repository and Repository Provider structures
 
-⚠️ **Repository** will not store data in memory, if you are looking for a storage that stores data in memory, You will need to add a [``PlayerStorage``](https://github.com/FairyProject/fairy/wiki) on the top of Repository
+⚠️ **Repository** will not store data in memory, if you are looking for a storage that stores data in memory, You will need to add a [``PlayerStorage``](https://github.com/FairyProject/fairy/wiki/PlayerStorage) on the top of Repository
 
 ## Repository Provider
 a Repository Provider is the handler to handle connection to each type of databases
