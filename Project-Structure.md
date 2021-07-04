@@ -13,10 +13,10 @@ The module will normally be ``<platform>-<module>``
 ## Module Structures and it purposes
 
 ### Core platform, Every module that will be used in every platform
-* ``core-base`` - The base of Fairy, It contains Bootstrap, Bean Service, Library Loader, Reflection, Aspect Annotation and Platform Abstract etc
-* ``core-storage`` - The storage module, It contains every utilities for Databases such as, H2, MySQL, MariaDB, Postgre and MongoDB
-* ``core-main`` - The other small utilites compilation, It contains Redis, Commands, Metadata and other small utilities
-* ``core-all`` - The module that compiled every module inside, you should normally depended on this module
+* [``core-base``](https://github.com/FairyProject/fairy/tree/master/core-base) - The base of Fairy, It contains Bootstrap, Bean Service, Library Loader, Reflection, Aspect Annotation and Platform Abstract etc
+* [``core-storage``](https://github.com/FairyProject/fairy/tree/master/core-storage) - The storage module, It contains every utilities for Databases such as, H2, MySQL, MariaDB, Postgre and MongoDB
+* [``core-main``](https://github.com/FairyProject/fairy/tree/master/core-main) - The other small utilites compilation, It contains Redis, Commands, Metadata and other small utilities
+* [``core-all``](https://github.com/FairyProject/fairy/tree/master/core-all) - The module that compiled every module inside, you should normally depended on this module
 
 ### Minecraft platform, The abstract modules for every Minecraft related platform
-* ``mc-abstract`` - The abstract module for Minecraft Related platform, It contains Localization and Player Storage Interfaces 
+* [``mc-abstract``](https://github.com/FairyProject/fairy/tree/master/mc-abstract) - The abstract module for Minecraft Related platform, It contains Localization and Player Storage Interfaces 
