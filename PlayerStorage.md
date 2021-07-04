@@ -2,7 +2,7 @@
 
 It is design to be used with Repository Storage system, Currently there is only 1 implementations
 
-* [``ThreadedPlayerStorage``]()
+* [``ThreadedPlayerStorage``](https://github.com/FairyProject/fairy/wiki/PlayerStorage#creating-thread-player-storage)
 * [``Usage``]()
 
 ## ThreadedPlayerStorage
