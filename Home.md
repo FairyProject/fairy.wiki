@@ -16,4 +16,4 @@ If you would like to contribute in this project, We would be very appreciated!
 
 ## Modules
 - `Localization` - *Upcoming* Fairy built-in Localization module for you to support multi-language without code a system yourself.
-- `Menu` - *Upcoming* Very easy and compat Menu system, code a Menu in very easy way
+- [`Menu`](https://github.com/FairyProject/fairy/wiki/Menu) - *Upcoming* Very easy and compat Menu system, code a Menu in very easy way
