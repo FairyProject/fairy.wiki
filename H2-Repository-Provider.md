@@ -1,3 +1,7 @@
+H2 is a part of SQL Storage, but it uses file instead of databases
+Which is a good storage for Flat File
+
+Repository Provider
 ```java
 package org.fairy.example.repo;
 
@@ -30,4 +34,9 @@ public class ExampleH2RepositoryProvider extends SimpleFileRepositoryProvider {
     }
 }
 
+```
+
+Register Repository Provider
+```java
+Storage.registerRepositoryProvider(new ExampleH2RepositoryProvider());
 ```
