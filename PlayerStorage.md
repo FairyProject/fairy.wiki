@@ -169,7 +169,7 @@ Or if you are using with Repository system, it's much easier, just change the bu
 ## Usage
 Example for you to get or save data from the storage you created
 
-Note that if you are using ThreadedPlayerStorage, you don't need to care if Data is loaded or not, more information check how ThreadedPlayerStorage were implemented
+Note that if you are using ThreadedPlayerStorage, the Data should always be loaded when you trying to get it, Unless you are doing something weird... more information check how ThreadedPlayerStorage were implemented
 
 ```java
     // Wiring the MyPlayerStorage to access it
