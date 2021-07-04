@@ -42,7 +42,7 @@ public class MyPlayerStorage extends ThreadedPlayerStorage<MyData> {
 
             /**
              * load async
-             * in this stage The Main Server doesn't yer register the Player, that means Bukkit.getPlayer() will not work in this stage
+             * in this stage The Main Server doesn't yet register the Player, that means Bukkit.getPlayer() will not work in this stage
              *
              * @param uuid the UUID of the Player
              * @param name the Name of the Player
@@ -70,7 +70,7 @@ public class MyPlayerStorage extends ThreadedPlayerStorage<MyData> {
 
     /**
      * on Loaded in Mojang Authentication Thread
-     * in this stage The Main Server doesn't yer register the Player, that means Bukkit.getPlayer() will not work in this stage
+     * in this stage The Main Server doesn't yet register the Player, that means Bukkit.getPlayer() will not work in this stage
      *
      * @param uuid   the UUID of the Player
      * @param name   the Name of the Player
