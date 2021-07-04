@@ -167,7 +167,7 @@ Or if you are using with Repository system, it's much easier, just change the bu
 ```
 
 ## Usage
-Example for you to gain data from the storage you created
+Example for you to get or save data from the storage you created
 
 ```java
     // Wiring the MyPlayerStorage to access it
