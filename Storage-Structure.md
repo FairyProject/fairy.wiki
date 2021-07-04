@@ -37,7 +37,7 @@ Repository has 2 generic, first is your **Data Class**, second is **Key Type**
 * **Data Class** - as it name, It's the class that stores every data
 * **Key Type** - the Key of the repository, if you are using it for Bukkit Player Data, UUID is recommended
 
-**WIP** ``[Serializable Objects]`` - How to make a serializable object that repository accepts
+**WIP** [``[Serializable Objects]``](https://github.com/FairyProject/fairy) - How to make a serializable object that repository accepts
 
 after you get the repository, you can now start using it, here is some example
 ```java
