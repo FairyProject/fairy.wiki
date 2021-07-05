@@ -21,4 +21,4 @@ If you would like to contribute in this project, We would be very appreciated!
   - [`H2`](https://github.com/FairyProject/fairy/wiki/H2-Repository-Provider) - H2 Database
   - [`Hikari`]() - HikariCP Databases, included MySQL, MariaDB, PostgreDB
   - [`Mongo`]() - MongoDB Database
-  - [`PlayerStorage`] - In Memory Cache Storage, let you cache Object in memory provide better performance
+  - [`PlayerStorage`](https://github.com/FairyProject/fairy/wiki/PlayerStorage) - In Memory Cache Storage, let you cache Object in memory provide better performance
