@@ -17,3 +17,8 @@ If you would like to contribute in this project, We would be very appreciated!
 ## Modules
 - `Localization` - *Upcoming* Fairy built-in Localization module for you to support multi-language without code a system yourself.
 - [`Menu`](https://github.com/FairyProject/fairy/wiki/Menu) - Very easy and compat Menu system, code a Menu in very easy way
+- [`Storage`](https://github.com/FairyProject/fairy/wiki/Storage-Structure) - Fairy Built-in compat storage structure, let you access databases without effort
+  - [`H2`](https://github.com/FairyProject/fairy/wiki/H2-Repository-Provider) - H2 Database
+  - [`Hikari`]() - HikariCP Databases, included MySQL, MariaDB, PostgreDB
+  - [`Mongo`]() - MongoDB Database
+  - [`PlayerStorage`] - In Memory Cache Storage, let you cache Object in memory provide better performance
