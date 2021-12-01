@@ -5,6 +5,7 @@
 
 ## Starting up
 * [``Preparing Environment``](https://github.com/FairyProject/fairy/wiki/Preparing-Environment)
+* [``Setup Project``](https://github.com/FairyProject/fairy/wiki/Setup-Project)
 
 ## Functionally
 * [``Menu``](https://github.com/FairyProject/fairy/wiki/Menu)
