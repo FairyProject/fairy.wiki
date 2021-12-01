@@ -1,5 +1,6 @@
 This is a very quick introduction for people who are interested in the module structure
 
+# OUTDATED (everything down below is outdated)
 ## Module Naming
 The module will normally be ``<platform>-<module>``
 
