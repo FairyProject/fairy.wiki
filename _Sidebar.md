@@ -3,6 +3,9 @@
 * [``Structure``](https://github.com/FairyProject/fairy/wiki/Project-Structure)
 * [``Versioning``](https://github.com/FairyProject/fairy/wiki/Versioning)
 
+## Starting up
+* [``Preparing Environment``](https://github.com/FairyProject/fairy/wiki/Preparing-Environment)
+
 ## Functionally
 * [``Menu``](https://github.com/FairyProject/fairy/wiki/Menu)
 * [``Storage``](https://github.com/FairyProject/fairy/wiki/Storage-Structure)
