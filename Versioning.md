@@ -41,3 +41,7 @@ Module versioning are separated from core, each module will contain it own versi
 | Module  | Current Version |
 | ------------- | ------------- |
 | [`bossbar`](https://github.com/FairyProject/fairy/tree/v5/io.fairyproject.modules/platform.mc/module.bossbar) | ![](https://img.shields.io/nexus/imanity-libraries/io.fairyproject/bukkit-bossbar?label=Bukkit&server=https%3A%2F%2Fmaven.imanity.dev&style=flat-square) |
+| [`hologram`](https://github.com/FairyProject/fairy/tree/v5/io.fairyproject.modules/platform.mc/module.hologram) | ![](https://img.shields.io/nexus/imanity-libraries/io.fairyproject/bukkit-hologram?label=Bukkit&server=https%3A%2F%2Fmaven.imanity.dev&style=flat-square) |
+| [`nametag`](https://github.com/FairyProject/fairy/tree/v5/io.fairyproject.modules/platform.mc/module.nametag) | ![](https://img.shields.io/nexus/imanity-libraries/io.fairyproject/module.nametag?label=MC&server=https%3A%2F%2Fmaven.imanity.dev&style=flat-square) |
+| [`sidebar`](https://github.com/FairyProject/fairy/tree/v5/io.fairyproject.modules/platform.mc/module.sidebar) | ![](https://img.shields.io/nexus/imanity-libraries/io.fairyproject/bukkit-sidebar?label=Bukkit&server=https%3A%2F%2Fmaven.imanity.dev&style=flat-square) |
+| [`tablist`](https://github.com/FairyProject/fairy/tree/v5/io.fairyproject.modules/platform.mc/module.tablist) | ![](https://img.shields.io/nexus/imanity-libraries/io.fairyproject/module.tablist?label=MC&server=https%3A%2F%2Fmaven.imanity.dev&style=flat-square) |
