@@ -1,6 +1,7 @@
 ## Project
 * [``Home``](https://github.com/FairyProject/fairy/wiki)
 * [``Structure``](https://github.com/FairyProject/fairy/wiki/Project-Structure)
+* [``Versioning``](https://github.com/FairyProject/fairy/wiki/Versioning)
 
 ## Functionally
 * [``Menu``](https://github.com/FairyProject/fairy/wiki/Menu)
