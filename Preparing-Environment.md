@@ -17,7 +17,7 @@ Integrated Development Environment or IDE is recommended. We suggest to use [Int
 
 * [InteliJ Fairy Intergration](https://plugins.jetbrains.com/plugin/17197-fairy-integration)
 
-We are not planning to make custom plugins for anything else than InteliJ. If you have any idea for custom plugins feel free to contact us.
+We are not planning to make custom plugins for anything else than InteliJ. If you have any idea for custom plugins feel free to contact us or contributing to fairy.
 
 # Gradle
 Gradle is the JVM Build Tools that are used for Fairy itself and plugins/applications made on top of Fairy.
