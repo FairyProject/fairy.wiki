@@ -1,26 +1,42 @@
 This is a very quick introduction for people who are interested in the module structure
 
-# Structures
+# Structures and Parts
 
+## Platform
+Platform is the core of fairy framework for each platforms, it may *not* exactly specify for a platform:
+  * **core** - The universal core that will be used everywhere, Containers, EventBus, Plugins are all inside. every other platforms will inherit this platform.
+  * **mc** - The universal platform for minecraft server related platform.
+  * **bukkit** - The platform for Bukkit related platform, working for any server software that uses bukkit as it base. inherit from mc platform.
+  * **app** - The platform for independent java application.
 
-# OUTDATED (everything down below is outdated)
-## Module Naming
-The module will normally be ``<platform>-<module>``
+## Module
+Module is the external module that will be used for plugins/apps that uses fairy framework, for example **storage** for Database storage such as MySQL, Mongo etc
 
-* ``platform``: The platform for this specific module, it may not exactly being a platform for example:
+* Modules will be externalized, you need to specify what module you want in fairy gradle plugin.
+* Modules will *not* be shaded into your compiled jar. instead it will download it self on boot.
+* Modules will be remapped, and a remapped jar will be cached in plugin's folder. Plugin compiled jar will pre-remap the module on compile.
 
-  * **core** - covers every module that will be used in every platform
-  * **mc** - covers every module that will be used in every Minecraft related platform
+| Module  | Description | Version |
+| ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
 
-* ``module``: Separate modules, for example **storage** for Database storage such as MySQL, Mongo etc
+# Internal Naming and Files
 
-## Module Structures and it purposes
+* [`io.fairyproject.platforms`](https://github.com/FairyProject/fairy/tree/v5/io.fairyproject.platforms)
+  * Every platform gradle module should be named `<platformName>-platform`
 
-### Core platform, Every module that will be used in every platform
-* [``core-base``](https://github.com/FairyProject/fairy/tree/master/core-base) - The base of Fairy, It contains Bootstrap, Bean Service, Library Loader, Reflection, Aspect Annotation and Platform Abstract etc
-* [``core-storage``](https://github.com/FairyProject/fairy/tree/master/core-storage) - The storage module, It contains every utilities for Databases such as, H2, MySQL, MariaDB, Postgre and MongoDB
-* [``core-main``](https://github.com/FairyProject/fairy/tree/master/core-main) - The other small utilites compilation, It contains Redis, Commands, Metadata and other small utilities
-* [``core-all``](https://github.com/FairyProject/fairy/tree/master/core-all) - The module that compiled every module inside, you should normally depended on this module
+* [`io.fairyproject.bootstraps`](https://github.com/FairyProject/fairy/tree/v5/io.fairyproject.bootstraps)
+  * Every platform gradle module should be named `<platformName>-bootstrap`
+  * The core bootstrap is an exception which it calls bootstrap in the naming. *may be changed in future*
 
-### Minecraft platform, The abstract modules for every Minecraft related platform
-* [``mc-abstract``](https://github.com/FairyProject/fairy/tree/master/mc-abstract) - The abstract module for Minecraft Related platform, It contains Localization and Player Storage Interfaces 
+* [`io.fairyproject.modules`](https://github.com/FairyProject/fairy/tree/v5/io.fairyproject.modules)
+  * Every universal module should be named `module.<moduleName>`
+  * Every platform specified module should be placed inside parent folder `platform.<platformName>`
+    * Gradle module should be named as `<platformName>-<moduleName>`. 
+    * For example: [`bukkit-items`](https://github.com/FairyProject/fairy/tree/v5/io.fairyproject.modules/platform.bukkit/bukkit-items) is a bukkit platform specific module, so it's inside [`platform.bukkit`](https://github.com/FairyProject/fairy/tree/v5/io.fairyproject.modules/platform.bukkit) and named `bukkit-items`.
+  * Every multi-platform module should have a parent folder named as `module.<moduleName>`
+    * Each platform should be named as `<platformName>-<moduleName>` and place inside the parent folder. 
+    * For original universal module it should be named as `core-<moduleName>`. 
+    * For example [`storage`](https://github.com/FairyProject/fairy/tree/v5/io.fairyproject.modules/module.storage) is a universal module, but for bukkit platform it has some extensive functions, so it's named `module.storage` for parent folder, and universal module is `core-storage`, and bukkit module is `bukkit-storage`.
+    * Parent folder should *not* have it own build.gradle.
