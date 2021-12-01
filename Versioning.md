@@ -1,9 +1,11 @@
 ## What is Fairy Versioning?
 
-To fit the special structure of Fairy, we've designed a **versioning system** for Fairy.
+To suit Fairy's unique structure, we have designed a **versioning system** for Fairy.
+
+We also recommend reading our [`Project Structure`](https://github.com/FairyProject/fairy/wiki/Project-Structure) to get a better knowledge about the versioning system.
 
 ## Core ![](https://img.shields.io/nexus/imanity-libraries/io.fairyproject/core-platform?label=Core&server=https%3A%2F%2Fmaven.imanity.dev&style=flat-square)
-The core versioning applies to platform cores and bootstraps. These packages are usually not often being modified.
+The versioning of the **Core** applies to the platform core and bootstraps. These packages and versions are rarely modified.
 
 | Package | Modules |
 | ------------- | ------------- |
@@ -12,7 +14,7 @@ The core versioning applies to platform cores and bootstraps. These packages are
 
 ## Modules
 
-Module versioning are separated from core, each module will contain it own versions, as a module could be updated consistently.
+Modules are versioned separately from the core, and each module will contain its own version, as a module can be continuously updated.
 
 ### [Universal](https://github.com/FairyProject/fairy/tree/v5/io.fairyproject.modules)
 | Module  | Current Version |
