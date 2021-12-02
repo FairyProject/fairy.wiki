@@ -5,10 +5,10 @@ Repository Provider
 ```java
 package org.fairy.example.repo;
 
-import org.fairy.example.MyPlugin;
-import org.fairy.bean.Autowired;
-import org.fairy.bean.Component;
-import org.fairy.mysql.config.file.SimpleFileRepositoryProvider;
+import io.fairyproject.example.MyPlugin;
+import io.fairyproject.bean.Autowired;
+import io.fairyproject.bean.Component;
+import io.fairyproject.mysql.config.file.SimpleFileRepositoryProvider;
 
 import java.nio.file.Path;
 
