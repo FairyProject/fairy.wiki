@@ -11,7 +11,7 @@
 * [``Container``](https://github.com/FairyProject/fairy/wiki/Container)
   * [``Service``](https://github.com/FairyProject/fairy/wiki/Service)
   * [``Component``](https://github.com/FairyProject/fairy/wiki/Component)
-    * [``CompoentRegistry``]()
+    * [``CompoentRegistry``](https://github.com/FairyProject/fairy/wiki/ComponentRegistry)
   * [``Register``]()
   * [``Autowired``]()
 * [``Menu``](https://github.com/FairyProject/fairy/wiki/Menu)
