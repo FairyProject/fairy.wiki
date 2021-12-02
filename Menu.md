@@ -16,12 +16,12 @@ import org.bukkit.Material;
 import org.bukkit.entity.Player;
 import org.bukkit.event.inventory.ClickType;
 import org.bukkit.inventory.ItemStack;
-import org.fairy.bukkit.menu.Button;
-import org.fairy.bukkit.menu.ButtonBuilder;
-import org.fairy.bukkit.menu.Menu;
-import org.fairy.bukkit.menu.buttons.DisplayButton;
-import org.fairy.bukkit.util.Chat;
-import org.fairy.bukkit.util.items.ItemBuilder;
+import io.fairyproject.bukkit.menu.Button;
+import io.fairyproject.bukkit.menu.ButtonBuilder;
+import io.fairyproject.bukkit.menu.Menu;
+import io.fairyproject.bukkit.menu.buttons.DisplayButton;
+import io.fairyproject.bukkit.util.Chat;
+import io.fairyproject.bukkit.util.items.ItemBuilder;
 
 public class ExampleMenu extends Menu {
 
@@ -104,9 +104,9 @@ simply extends `PaginatedMenu`
 and here's the Example;
 ```java
 import org.bukkit.Material;
-import org.fairy.bukkit.menu.buttons.DisplayButton;
-import org.fairy.bukkit.menu.pagination.PaginatedMenu;
-import org.fairy.bukkit.util.items.ItemBuilder;
+import io.fairyproject.bukkit.menu.buttons.DisplayButton;
+import io.fairyproject.bukkit.menu.pagination.PaginatedMenu;
+import io.fairyproject.bukkit.util.items.ItemBuilder;
 
 public class ExamplePaginatedMenu extends PaginatedMenu {
 
@@ -163,10 +163,10 @@ For example:
 ```java
 import org.bukkit.Bukkit;
 import org.bukkit.Material;
-import org.fairy.bukkit.menu.Button;
-import org.fairy.bukkit.menu.buttons.DisplayButton;
-import org.fairy.bukkit.menu.pagination.PaginatedListMenu;
-import org.fairy.bukkit.util.items.ItemBuilder;
+import io.fairyproject.bukkit.menu.Button;
+import io.fairyproject.bukkit.menu.buttons.DisplayButton;
+import io.fairyproject.bukkit.menu.pagination.PaginatedListMenu;
+import io.fairyproject.bukkit.util.items.ItemBuilder;
 
 import java.util.List;
 
