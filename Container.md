@@ -38,3 +38,8 @@ import io.fairyproject.container.PreInitialize;
 ```
 
 Every ways/annotations to listen life cycle change are listed above in the states table.
+
+## SimpleContainerObject
+The simplified ContainerObject, it usually this ContainerObject are not fully controlled by Fairy Container Context. it's not constructed by Fairy, the content of Fairy is not predicated. Plugins and `@Register` will register the instance as SimpleContainerObject.
+
+> Life Cycle methods will not be taking care for SimpleContainerObject.
