@@ -8,6 +8,12 @@
 * [``Setup Project``](https://github.com/FairyProject/fairy/wiki/Setup-Project)
 
 ## Functionally
+* [``Container``](https://github.com/FairyProject/fairy/wiki/Container)
+  * [``Service``]()
+  * [``Component``]()
+    * [``CompoentRegistry``]()
+  * [``Register``]()
+  * [``Autowired``]()
 * [``Menu``](https://github.com/FairyProject/fairy/wiki/Menu)
 * [``Storage``](https://github.com/FairyProject/fairy/wiki/Storage-Structure)
   * [``H2``](https://github.com/FairyProject/fairy/wiki/H2-Repository-Provider)
