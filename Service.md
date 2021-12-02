@@ -84,3 +84,6 @@ public class ExamplePlugin extends Plugin {
 
 }
 ```
+
+### Naming
+It's depends on you, you can keep it like how you name it before *(like `XXXXXManager`, `XXXXXHandler` etc)*. But in official fairy project, we used to call `XXXXXService`.
