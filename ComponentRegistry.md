@@ -138,3 +138,8 @@ Now we can start iterate through the components we've registered!
 ```
 
 And after all of these, when we try to do `ExampleService.add(uuid, "example")`, if you received IllegalArgumentException, that means it registered successfully!
+
+### More Real World Scenarios
+- UHC's Scenarios
+- AntiCheat's Checks
+- and even more similar structures!
