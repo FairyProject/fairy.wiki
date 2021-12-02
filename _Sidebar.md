@@ -10,7 +10,7 @@
 ## Functionally
 * [``Container``](https://github.com/FairyProject/fairy/wiki/Container)
   * [``Service``](https://github.com/FairyProject/fairy/wiki/Service)
-  * [``Component``]()
+  * [``Component``](https://github.com/FairyProject/fairy/wiki/Component)
     * [``CompoentRegistry``]()
   * [``Register``]()
   * [``Autowired``]()
