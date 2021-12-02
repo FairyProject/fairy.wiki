@@ -41,4 +41,7 @@ public class ExampleListener implements Listener {
 }
 ```
 
+### Important note for Component
+> Component's `CONSTRUCT` and `PRE_INIT` state is deprioritized compare to Service's `PRE_INIT`, `PRE_INIT` of Service will always be first, and then `CONSTRUCT` & `PRE_INIT` Component
+
 To expand Component into it full potential, I would suggest you to give `ComponentRegistry` a read!
