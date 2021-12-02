@@ -1,5 +1,5 @@
 ## Component
-Component is inherited from [`BaseContainerObject`](https://github.com/FairyProject/fairy/wiki/Container#basecontainerobject), it's a single instance ContainerObject that has a parent `CompoentRegistry` to handle construction. It's a very unique solution for things that may require registration. by using Component, you can save up a lot of times of these process, just have a registry and you can use Component to scan through, register, and handle life cycles for every classes.
+Component is inherited from [`BaseContainerObject`](https://github.com/FairyProject/fairy/wiki/Container#basecontainerobject), it's a single instance ContainerObject that has a parent [`CompoentRegistry`](https://github.com/FairyProject/fairy/wiki/ComponentRegistry) to handle construction. It's a very unique solution for things that may require registration. by using Component, you can save up a lot of times of these process, just have a registry and you can use Component to scan through, register, and handle life cycles for every classes.
 
 To use Component, you need to have CompoentRegistry setup completed. And create a class where you want the Component to be, and put `@io.fairyproject.container.Component` on top of it, finally extend/implements the class that CompoentRegistry are listening too.
 
