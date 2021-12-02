@@ -43,6 +43,58 @@ import io.fairyproject.container.PreInitialize;
 
 Every ways/annotations to listen life cycle change are listed above in the states table.
 
+### Important Note for BaseContainerObject
+> BaseContainerObject are fully controlled under Fairy, you shouldn't need to construct it yourself.
+
+### Constructor
+For BaseContainerObject, you can directly put ContainerObject type into parameter to get instance of ContainerObject directly in constructor.
+
+Example:
+```java
+import io.fairyproject.container.Service;
+import io.fairyproject.module.ModuleService;
+
+@Service
+public class ExampleService {
+    
+    /*
+        we have ModuleService in constructor
+        when ContainerObject being constructed
+        it will build parameters before constructing depend on parameters.
+    */
+    public ExampleService(ModuleService moduleService) {
+        System.out.println("We get an instance of ExampleService! " + moduleService);
+    }
+...
+```
+
+If you have multiple constructors, you can use `@io.fairyproject.container.ContainerConstruct` to specify the constructor for fairy to construct the instance.
+
+Example:
+```java
+import io.fairyproject.container.ContainerConstruct;
+import io.fairyproject.container.Service;
+import io.fairyproject.module.ModuleService;
+
+@Service
+public class ExampleService {
+
+    // Other constructor
+    public ExampleService() {
+        
+    }
+    
+    // The constructor you want fairy to construct
+    @ContainerConstruct
+    public ExampleService(ModuleService moduleService) {
+        System.out.println("We get an instance of ExampleService! " + moduleService);
+    }
+...
+```
+
+### Important Note for Container Constructor
+> When using container constructor, you should give attention to avoid circular dependency.
+
 ## SimpleContainerObject
 The simplified ContainerObject, it usually this ContainerObject are not fully controlled by Fairy Container Context. it's not constructed by Fairy, the content of instance is not predictable by Fairy. Plugins and `@Register` will register the instance as SimpleContainerObject.
 
