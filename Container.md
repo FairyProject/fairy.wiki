@@ -7,11 +7,11 @@ Every stored instance will be recognized ContainerObject in internal system. Whe
 > A ContainerObject should only have 1 single instance.
 
 ## BaseContainerObject
-The base ContainerObject, It's the actual ContainerObject that life cycles are fully controlled by Fairy. Life cycle of container object has 5 states:
-
 **Types inherited BaseContainerObject:**
 - [`Service`](https://github.com/FairyProject/fairy/wiki/Service)
 - [`Component`](https://github.com/FairyProject/fairy/wiki/Component)
+
+The base ContainerObject, It's the actual ContainerObject that life cycles are fully controlled by Fairy. Life cycle of container object has 5 states:
 
 | State | Description | Listen |
 | ---------- | ---------- | ---------- |
