@@ -13,10 +13,10 @@ As the name, Most of work related to IO will be done in off Main-Thread
 ### Creating Storage
 ```java
 import org.bukkit.entity.Player;
-import org.fairy.bean.Service;
-import org.fairy.bukkit.player.storage.ThreadedPlayerStorage;
-import org.fairy.bukkit.player.storage.ThreadedPlayerStorageConfiguration;
-import org.fairy.task.Task;
+import io.fairyproject.bean.Service;
+import io.fairyproject.bukkit.player.storage.ThreadedPlayerStorage;
+import io.fairyproject.bukkit.player.storage.ThreadedPlayerStorageConfiguration;
+import io.fairyproject.task.Task;
 
 import java.util.UUID;
 import java.util.concurrent.CompletableFuture;
