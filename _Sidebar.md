@@ -13,7 +13,7 @@
   * [``Component``](https://github.com/FairyProject/fairy/wiki/Component)
     * [``CompoentRegistry``](https://github.com/FairyProject/fairy/wiki/ComponentRegistry)
   * [``Register``]()
-  * [``Autowired``]()
+  * [``Autowired``](https://github.com/FairyProject/fairy/wiki/Autowired)
 * [``Menu``](https://github.com/FairyProject/fairy/wiki/Menu)
 * [``Storage``](https://github.com/FairyProject/fairy/wiki/Storage-Structure)
   * [``H2``](https://github.com/FairyProject/fairy/wiki/H2-Repository-Provider)
