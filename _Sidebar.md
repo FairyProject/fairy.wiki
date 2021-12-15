@@ -7,7 +7,7 @@
 * [``Preparing Environment``](https://github.com/FairyProject/fairy/wiki/Preparing-Environment)
 * [``Setup Project``](https://github.com/FairyProject/fairy/wiki/Setup-Project)
 
-## Functionally
+## Core
 * [``Container``](https://github.com/FairyProject/fairy/wiki/Container)
   * [``Service``](https://github.com/FairyProject/fairy/wiki/Service)
   * [``Component``](https://github.com/FairyProject/fairy/wiki/Component)
@@ -18,3 +18,6 @@
 * [``Storage``](https://github.com/FairyProject/fairy/wiki/Storage-Structure)
   * [``H2``](https://github.com/FairyProject/fairy/wiki/H2-Repository-Provider)
   * [``PlayerStorage``](https://github.com/FairyProject/fairy/wiki/PlayerStorage)
+
+## Minecraft
+* [``Sidebar``]()
