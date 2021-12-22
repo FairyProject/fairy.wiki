@@ -20,4 +20,4 @@
   * [``PlayerStorage``](https://github.com/FairyProject/fairy/wiki/PlayerStorage)
 
 ## Minecraft
-* [``Sidebar``]()
+* [``Sidebar``](https://github.com/FairyProject/fairy/wiki/Sidebar)
