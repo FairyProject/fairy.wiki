@@ -39,4 +39,5 @@ Module is the external module that will be used for plugins/apps that uses fairy
     * Each platform should be named as `<platformName>-<moduleName>` and place inside the parent folder. 
     * For original universal module it should be named as `core-<moduleName>`. 
     * For example [`storage`](https://github.com/FairyProject/fairy/tree/v5/io.fairyproject.modules/module.storage) is a universal module, but for bukkit platform it has some extensive functions, so it's named `module.storage` for parent folder, and universal module is `core-storage`, and bukkit module is `bukkit-storage`.
-    * Parent folder should *not* have it own build.gradle.
+    * Parent folder should *not* have it own build.gradle, instead it should have a parent.gradle and have the module version here.
+    * Each sub module shouldn't have it own versioning, it will inherit from parent.gradle by having `apply from: "$parent.projectDir/parent.gradle"` on top of the build.gradle.
