@@ -4,7 +4,7 @@ Autowired is a powerful tool for you to lookup ContainerObject in a very easy wa
 Annotation: ``io.fairyproject.container.Autowired``
 
 ### ContainerObject Field Injection
-Any kind of ContainerObject will scan through all the fields and search if the field has `@Autowired` annotation. If it does, it will search ContainerObject by field type, and inject into the field.
+Any kind of ContainerObject will scan through all the fields and search if the field has `@Autowired` annotation. it will search ContainerObject by field type, and inject into the field.
 
 Example code:
 ```java
@@ -24,7 +24,7 @@ public class ExampleService {
 ```
 
 ### Static Field Injection
-All static field can be injected for Autowired, if the field has `@Autowired` annotation. If it does, it will search ContainerObject by field type, and inject into the field.
+All static field can be injected for Autowired, if the field has `@Autowired` annotation. it will search ContainerObject by field type, and inject into the field.
 
 Example code:
 ```java
