@@ -1,4 +1,4 @@
-Container is the Fairy instance storing system. It will handle **Lookup**, **Storing** and **Life Cycle** for container object.
+Container is the Fairy [dependency injection](https://en.wikipedia.org/wiki/Dependency_injection#Types_of_dependency_injection) system. It will handle **Lookup**, **Storing** and **Life Cycle** for container object.
 It's inspired from Spring Framework's Bean system.
 
 # ContainerObject
