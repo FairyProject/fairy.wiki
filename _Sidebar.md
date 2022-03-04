@@ -2,6 +2,7 @@
 * [``Home``](https://github.com/FairyProject/fairy/wiki)
 * [``Structure``](https://github.com/FairyProject/fairy/wiki/Project-Structure)
 * [``Versioning``](https://github.com/FairyProject/fairy/wiki/Versioning)
+  * [``Repository Policy``](https://github.com/FairyProject/fairy/wiki/Repository-Policy)
 
 ## Starting up
 * [``Preparing Environment``](https://github.com/FairyProject/fairy/wiki/Preparing-Environment)
