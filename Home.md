@@ -9,6 +9,8 @@
   <a><img alt="Authors" src="https://img.shields.io/badge/Authors-LeeGod-blue"></a>  
 </p>
 
+> WARNING: Fairy documentation is current outdated, it will take some time before it's up-to-date to 0.6.2.
+
 ## Introduction
 Fairy is a framework that optimized for cross-platform and Large Structure Java application / plugins
 
