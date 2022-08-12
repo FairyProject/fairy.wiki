@@ -20,7 +20,7 @@
   * [``PlayerStorage``](https://github.com/FairyProject/fairy/wiki/PlayerStorage)
 
 ## Modules
-* [``Commands``](https://github.com/FairyProject/fairy/wiki/modules/command)
+* [``Commands``](https://github.com/FairyProject/fairy/wiki/Command)
 
 
 ## Minecraft
