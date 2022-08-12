@@ -69,3 +69,7 @@ As you can see, at the click of an annotation, you are capable of adding argumen
 - `UUID`: Values accepted: Any valid UUID following the UUIDv4 format (8-4-4-4-12 for a total of 36 characters (32 hexadecimal characters and 4 hyphens). For example: `123e4567-e89b-12d3-a456-426614174000`.)
 
 You may also create your own ArgTransformer. [View here](https://github.com/FairyProject/fairy/wiki/Command-Arg-Transformer)
+
+## Sub-commands
+
+To create sub-commands, you may view the documentation available [here](https://github.com/FairyProject/fairy/wiki/Command-Sub-Command). Additionally, you may snoop around the [BaseCommand](https://github.com/FairyProject/fairy/blob/v6/io.fairyproject.modules/module.command/core-command/src/main/java/io/fairyproject/command/BaseCommand.java) class.
