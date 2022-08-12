@@ -19,6 +19,10 @@
   * [``H2``](https://github.com/FairyProject/fairy/wiki/H2-Repository-Provider)
   * [``PlayerStorage``](https://github.com/FairyProject/fairy/wiki/PlayerStorage)
 
+## Modules
+* [``Commands``](https://github.com/FairyProject/fairy/wiki/module/command)
+
+
 ## Minecraft
 * [``Sidebar``](https://github.com/FairyProject/fairy/wiki/Sidebar)
 * [``Menu``](https://github.com/FairyProject/fairy/wiki/Menu)
