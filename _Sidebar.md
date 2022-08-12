@@ -21,6 +21,7 @@
 
 ## Modules
 * [``Commands``](https://github.com/FairyProject/fairy/wiki/Command)
+  * [``Sub-commands``](https://github.com/FairyProject/fairy/wiki/Command-Sub-Command)
   * [``Custom Arguments``](https://github.com/FairyProject/fairy/wiki/Command-Arg-Transformer)
 
 
