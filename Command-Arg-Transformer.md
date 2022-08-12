@@ -38,7 +38,17 @@ public class User {
 }
 ```
 
-What you would typically have for a command is the following:
+Now, we wish to create the command "finduser" which would find a user in our service, and return to us his username. We would want the syntax to be:
+```s
+/finduser <username>
+```
+
+And we would want the output to be:
+```
+[Fairy] Halo <user>!
+```
+
+If you've previously missed the last tutorial on the basics of commands, we highly advise you go read it [here](https://github.com/FairyProject/fairy/wiki/Command). Following the same principles of the last tutorial, we would typically have for a command the following:
 
 ```java
 @Obj
@@ -66,7 +76,9 @@ public class TestCommand extends BaseCommand {
 }
 ```
 
-But this is boring. We don't like this. So lets create an Arg transformer.
+But this is boring. If we're having to add null checks and user conversion in *every single method*, it's going to get annoying *very* fast. And as the programming paradigm reminds us, "DRY" (Don't Repeat Yourself). 
+
+So lets create an Arg transformer to handle this in an automated fashion.
 
 ```java
 @Obj
@@ -95,6 +107,8 @@ public class UserArgTransformer implements ArgTransformer<User> {
         final User user = userService.getUser(s);
 
         if (user == null) {
+            // Failure will cause an internal exception.
+            // No need for returns here.
             this.fail("User does not exist");
         }
         return user;
@@ -111,7 +125,7 @@ public class UserArgTransformer implements ArgTransformer<User> {
 }
 ```
 
-With this argument transformer, we can effectively do
+With this argument transformer, whenever `@Arg` preceeds a `User` object, it will pass the String into the ArgTransformer, which will successfully (or unsuccesfully!) parse it. we can effectively do
 the following:
 
 ```java
@@ -130,4 +144,4 @@ public class TestCommand extends BaseCommand {
 }
 ```
 
-Pretty cool right!
+Pretty cool right! Now that we've automated the parsing, you may use as many custom arguments; Heck, you may even create behaviours if a user uses a particular attribute!
