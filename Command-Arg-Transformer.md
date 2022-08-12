@@ -1,0 +1,133 @@
+# Command - Custom Arg Transformer
+
+Writing your own custom argument may be crucial at times. What if you wanted the user to specify the username of another user! You could, as opposed to writing a user query every single time in your command, just create a custom argument processor for the class "Player".
+
+Lets say we have the following service:
+```java
+@Service
+public class UserService {
+    private final Map<String, User> users = new HashMap<>();
+
+    public void addUser(final User user) {
+        users.put(user.getName(), user);
+    }
+
+    public User getUser(final String name) {
+        return users.get(name);
+    }
+
+    public List<String> getMatching(final String name) {
+        // Performance go brrr
+        return users.keySet()
+                .stream()
+                .filter(e -> e.contains(name))
+                .collect(Collectors.toList());
+}
+```
+```java
+public class User {
+    private final String name;
+
+    public User(final String name) {
+        this.name = name;
+    }
+
+    public String getName() {
+        return name;
+    }
+}
+```
+
+What you would typically have for a command is the following:
+
+```java
+@Obj
+@Command(value = "finduser", permissionNode = "fairy.test")
+@CommandPresence(DefaultPresenceProvider.class)
+public class TestCommand extends BaseCommand {
+
+    @Arg("name")
+    private String name
+
+    @Autowired
+    private UserService userService;
+
+    @Override
+    public void onHelp(CommandContext sctx) {
+        final User user = userService.getUser(name);
+
+        if (user == null) {
+            sctx.sendMessage(MessageType.ERROR, String.format("Could not find user of name %s!", user.getName()));
+            return;
+        }
+
+        sctx.sendMessage(MessageType.INFO, String.format("Halo %s!", user.getName()));
+    }
+}
+```
+
+But this is boring. We don't like this. So lets create an Arg transformer.
+
+```java
+@Obj
+public class UserArgTransformer implements ArgTransformer<User> {
+
+    // Cute dependency injection
+    @Autowired
+    private UserService userService;
+
+    /**
+     * This is the array of classes this support.
+     * You can add all subclasses too if they share
+     * a common superparent. 
+     */ 
+    @Override
+    public Class[] type() {
+        return new Class[]{User.class};
+    }
+
+    /**
+     * This is what parses the argument from a "String"
+     * to the object you specify.
+     */ 
+    @Override
+    public User transform(CommandContext commandContext, String s) throws ArgTransformException {
+        final User user = userService.getUser(s);
+
+        if (user == null) {
+            this.fail("User does not exist");
+        }
+        return user;
+    }
+
+    /**
+     * This is to support Tab completion, most
+     * often used on Minecraft and CLI apps
+     */
+    @Override
+    public List<String> tabComplete(CommandContext commandContext, String source) throws ArgTransformException {
+        return userService.getMatching(source);
+    }
+}
+```
+
+With this argument transformer, we can effectively do
+the following:
+
+```java
+@Obj
+@Command(value = "finduser", permissionNode = "fairy.test")
+@CommandPresence(DefaultPresenceProvider.class)
+public class TestCommand extends BaseCommand {
+
+    @Arg("user")
+    private User user
+
+    @Override
+    public void onHelp(CommandContext sctx) {
+        sctx.sendMessage(MessageType.INFO, String.format("Halo %s!", user.getName()));
+    }
+}
+```
+
+Pretty cool right!
