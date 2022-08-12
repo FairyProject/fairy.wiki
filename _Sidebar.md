@@ -21,7 +21,7 @@
 
 ## Modules
 * [``Commands``](https://github.com/FairyProject/fairy/wiki/Command)
-  * ``Custom Arguments``](https://github.com/FairyProject/fairy/wiki/Command-Arg-Transformer)
+  * [``Custom Arguments``](https://github.com/FairyProject/fairy/wiki/Command-Arg-Transformer)
 
 
 ## Minecraft
