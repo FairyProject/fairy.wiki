@@ -54,3 +54,34 @@ stateMachine.state(ExampleState.A)
 After having states, you can already start using it by calling `stateMachine.start(S, trigger)`, put the initial state at first parameter and a trigger (nullable) to start,
 and `stateMachine.swap(S, trigger)` to swap current state to a specified state.
 In side state machine, it will handle the transition and state life cycle for you. 
+
+This is basically all you need for a simple state machine, but to make it more easier, we provided another system called **Trigger**.
+
+## Triggers
+
+Triggers are the system allows you to fire and listen to different events easiler inside of a state.
+A trigger can be fired from anywhere, but it will only be listened by the current state. 
+
+Triggering something will be covered by the class `Trigger`. A `Trigger` instance may NOT contain a T instance, it could also be other thing.
+
+To have a `Trigger` instance, there are two ways.
+
+1. `Trigger.of(T)` which creates a trigger that contains a T instance.
+
+2. `Trigger.keyed("KEY")` which creates a trigger that has a key in it but may not have a T instance.
+
+To fire a trigger, you simply call `stateMachine.fire(T)` or `stateMachine.fire(Trigger)`.
+
+And to listen a trigger, you can do it while in the state machine building codes.
+
+```java
+    stateMachine.state(ExampleState.A)
+            .handleStart(t -> System.out.println("A has started in handleStart()!"))
+            .handleTick(() -> System.out.println("A is being ticked in handleTick()!"))
+            .handleStop(t -> System.out.println("A has stopped in handleStop()!"))
+            .handler(StateHandler.<ExampleState, ExampleTrigger>builder()
+                    .onStart(() -> System.out.println("We can also do all of them in StateHandler approach!"))
+                    .build())
+            // When trigger happened, do something!
+            .when(ExampleTrigger.T1, t -> t.run(() -> System.out.println("T1 has been fired!")));
+```
