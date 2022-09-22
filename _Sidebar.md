@@ -15,6 +15,7 @@
     * [``ComponentRegistry``](https://github.com/FairyProject/fairy/wiki/ComponentRegistry)
   * [``Register``](https://github.com/FairyProject/fairy/wiki/Register)
   * [``Autowired``](https://github.com/FairyProject/fairy/wiki/Autowired)
+* [``State Machine``](https://github.com/FairyProject/fairy/wiki/State-Machine)
 * [``Storage``](https://github.com/FairyProject/fairy/wiki/Storage-Structure)
   * [``H2``](https://github.com/FairyProject/fairy/wiki/H2-Repository-Provider)
   * [``PlayerStorage``](https://github.com/FairyProject/fairy/wiki/PlayerStorage)
