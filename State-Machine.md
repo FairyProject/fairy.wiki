@@ -75,13 +75,65 @@ To fire a trigger, you simply call `stateMachine.fire(T)` or `stateMachine.fire(
 And to listen a trigger, you can do it while in the state machine building codes.
 
 ```java
-    stateMachine.state(ExampleState.A)
-            .handleStart(t -> System.out.println("A has started in handleStart()!"))
-            .handleTick(() -> System.out.println("A is being ticked in handleTick()!"))
-            .handleStop(t -> System.out.println("A has stopped in handleStop()!"))
-            .handler(StateHandler.<ExampleState, ExampleTrigger>builder()
-                    .onStart(() -> System.out.println("We can also do all of them in StateHandler approach!"))
-                    .build())
-            // When trigger happened, do something!
-            .when(ExampleTrigger.T1, t -> t.run(() -> System.out.println("T1 has been fired!")));
+stateMachine.state(ExampleState.A)
+        .handleStart(t -> System.out.println("A has started in handleStart()!"))
+        .handleTick(() -> System.out.println("A is being ticked in handleTick()!"))
+        .handleStop(t -> System.out.println("A has stopped in handleStop()!"))
+        .handler(StateHandler.<ExampleState, ExampleTrigger>builder()
+                .onStart(() -> System.out.println("We can also do all of them in StateHandler approach!"))
+                .build())
+        // When a trigger fired, do something!
+        .when(ExampleTrigger.T1, t -> t.run(() -> System.out.println("T1 has been fired!")));
+```
+
+You also can do multiple tasks which in a trigger event.
+
+```java
+state.when(ExampleTrigger.T1, t -> t
+            .run(() -> System.out.println("T1 has been fired!"))
+            // transits to another state using .to(S) 
+            .to(ExampleState.B));
+```
+
+Finally, you can also handle uncatched triggers using `state.unhandled(trigger -> )`
+
+```java
+state.unhandled(trigger -> System.out.println("Unhandled trigger: " + trigger));
+```
+
+## Example
+
+```java
+        StateMachine<ExampleState, ExampleTrigger> stateMachine = StateMachine.create();
+
+        stateMachine.state(ExampleState.A)
+                .handleStart(t -> System.out.println("A has started in handleStart()!"))
+                .handleTick(() -> System.out.println("A is being ticked in handleTick()!"))
+                .handleStop(t -> System.out.println("A has stopped in handleStop()!"))
+                .handler(StateHandler.<ExampleState, ExampleTrigger>builder()
+                        .onStart(() -> System.out.println("We can also do all of them in StateHandler approach!"))
+                        .build())
+                .when(ExampleTrigger.T1, t -> t
+                        .run(() -> System.out.println("T1 has been fired!"))
+                        .to(ExampleState.B))
+                .unhandled(trigger -> System.out.println("Unhandled trigger: " + trigger));
+        stateMachine.state(ExampleState.B)
+                .handleStart(t -> System.out.println("B"))
+                .when(ExampleTrigger.T2, trigger -> trigger.to(ExampleState.C));
+        stateMachine.state(ExampleState.C)
+                .handleStart(t -> System.out.println("C"))
+                .when(ExampleTrigger.T3, TriggerTask::end);
+
+        // Start at A, current state should be A
+        stateMachine.start(ExampleState.A, null);
+
+        Assertions.assertEquals(ExampleState.A, stateMachine.current());
+
+        // Fire T1, current state should be B
+        stateMachine.fire(ExampleTrigger.T1);
+
+        Assertions.assertEquals(ExampleState.B, stateMachine.current());
+
+        // Fire T2, current state should be C
+        stateMachine.fire(ExampleTrigger.T2);
 ```
