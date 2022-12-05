@@ -65,7 +65,7 @@ As you can see, at the click of an annotation, you are capable of adding argumen
 - `Double`: Values accepted: Any double formatted "0.001" etc. NaN, Infinity and "E" values are rejected.
 - `Float`: Values accepted: Any float formatted "0.001" etc. NaN, Infinity and "E" values are rejected.
 - `Integer`: Values accepted: Any integer from `-2147483648` to `2147483647`
-- `Float`: Values accepted: Any long formatted "10000000" from `-9223372036854775808` to `9223372036854775807`. NaN, Infinity and "E" values are rejected.
+- `Long`: Values accepted: Any long formatted "10000000" from `-9223372036854775808` to `9223372036854775807`. NaN, Infinity and "E" values are rejected.
 - `UUID`: Values accepted: Any valid UUID following the UUIDv4 format (8-4-4-4-12 for a total of 36 characters (32 hexadecimal characters and 4 hyphens). For example: `123e4567-e89b-12d3-a456-426614174000`.)
 
 You may also create your own ArgTransformer. [View here](https://github.com/FairyProject/fairy/wiki/Command-Arg-Transformer)
