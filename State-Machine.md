@@ -76,6 +76,15 @@ stateMachineBuilder.transition()
 ## Example
 
 ```java
+
+    private enum ExampleState implements State {
+        A, B, C
+    }
+
+    private enum ExampleSignal implements Signal {
+        T1, T2, T3
+    }
+
         StateMachineBuilder builder = StateMachine.builder();
         builder.initialState(ExampleState.A);
         builder.state(ExampleState.A)
