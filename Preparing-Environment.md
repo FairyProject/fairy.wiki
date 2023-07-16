@@ -13,9 +13,9 @@ Both AdoptOpenJDK and Orcale's Offical JDK should works fine.
 * [AdoptOpenJDK JDK 8](https://adoptopenjdk.net/?variant=openjdk8&jvmVariant=hotspot)
 
 # IDE and Plugins
-Integrated Development Environment or IDE is recommended. We suggest to use [InteliJ IDEA](https://www.jetbrains.com/idea/download) as we have a custom made InteliJ plugin that would enhance your development experience.
+Integrated Development Environment or IDE is recommended. We suggest to use [InteliJ IDEA](https://www.jetbrains.com/idea/download).
 
-* [InteliJ Fairy Intergration](https://plugins.jetbrains.com/plugin/17197-fairy-integration)
+~~* [InteliJ Fairy Intergration](https://plugins.jetbrains.com/plugin/17197-fairy-integration)~~ (Deprecated 2022, please use https://github.com/FairyProject/fairy-bukkit-module-template until we find someone motivated enough to write the template xd)
 
 We are not planning to make custom plugins for anything else than InteliJ. If you have any idea for custom plugins feel free to contact us or contributing to fairy.
 
