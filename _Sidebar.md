@@ -27,6 +27,7 @@
 
 
 ## Minecraft
+* [``Listener``](https://github.com/FairyProject/fairy/wiki/Listeners)
 * [``Sidebar``](https://github.com/FairyProject/fairy/wiki/Sidebar)
 * [``Hologram``](https://github.com/FairyProject/fairy/wiki/Hologram)
 * [``Menu``](https://github.com/FairyProject/fairy/wiki/Menu)
