@@ -3,7 +3,20 @@ Since Fairy requires Gradle as build tool to work, You will first need to create
 
 Normally your IDE should including something to create a fresh new Gradle Project, But if you don't, you can check [Gradle's official documentation](https://docs.gradle.org/current/samples/sample_building_java_libraries.html) on how to build a fresh gradle project.
 
-## Gradle Plugin ![](https://img.shields.io/gradle-plugin-portal/v/io.fairyproject?label=Plugin)
+## For beginners: Fairy Bukkit Template
+To use this, please make sure you have a **minimum** of these qualifications:
+- Understanding of Git ([What is git?](https://www.javatpoint.com/git))
+- Understanding of Gradle ([What is Gradle?](https://www.javatpoint.com/gradle))
+
+To proceed, please head to [the official Fairy bukkit template repository](https://github.com/FairyProject/fairy-bukkit-module-template) and follow these instructions:
+
+![First instruction](https://camo.githubusercontent.com/364696b74cc8102db9bfa817f6370d31cd1da9c3de7659175236de68f3bfbbf3/68747470733a2f2f692e696d6775722e636f6d2f585950613376362e706e67)
+<img width="895" alt="Screenshot 2023-07-16 at 15 46 13" src="https://github.com/FairyProject/fairy/assets/30368557/467c8125-05e1-4d43-95f6-e87a8d031051">
+<img width="802" alt="Screenshot 2023-07-16 at 15 46 49" src="https://github.com/FairyProject/fairy/assets/30368557/bfe88498-3c36-4abd-9bbd-c3b9217b49eb">
+
+
+
+## For experienced users: Gradle Plugin ![](https://img.shields.io/gradle-plugin-portal/v/io.fairyproject?label=Plugin)
 After having a fresh Gradle project, you will need to configure [Fairy gradle plugin](https://plugins.gradle.org/plugin/io.fairyproject)
 
 Adding Fairy plugin to your project `build.gradle` file:
