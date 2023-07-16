@@ -2,14 +2,38 @@
 
 The command module represents the Fairy module allowing users to interact directly with services, repositories and any sort of handler via the logistic of commands. This feature is predominantly used in bots (Discord, Slack, Telegram, etc...), in shell applications (trading automations etc...) and in Game servers (Minecraft, Rust, etc..).
 
+## Adding the command module
+
+In your module build.gradle, please add the following dependency:
+
+```groovy
+dependencies {
+    api("io.fairyproject:module.command")
+
+    // Other dependencies
+}
+```
+
+If you are using **Bukkit**, you may add instead:
+
+```groovy
+dependencies {
+    api("io.fairyproject:bukkit-command")
+
+    // Other dependencies
+}
+```
+
+Tada! You're all set. Lets create your first command 👍 
+
+
 ## Creating your first command
 
 By default, you must extend the `BaseCommand`, as seen below
 
 ```java
-@Obj
+@InjectableComponent
 @Command(value = "testfairy", permissionNode = "fairy.test")
-@CommandPresence(DefaultPresenceProvider.class)
 public class TestCommand extends BaseCommand {
 
     @Override
@@ -21,7 +45,7 @@ public class TestCommand extends BaseCommand {
 ```
 
 First, lets deconstruct our annotations:
-- `@Obj`: Typical annotation which will you find pretty much everywhere. This allows for the 
+- `@InjectableComponent`: Typical annotation which will you find pretty much everywhere. This allows for the 
 Fairy framework to inject your command
 - `@Command`: This is what determines the typical info about your command, such as the name etc...
 - `@CommandPresence`: Completely optional if you're going to make use of the CommandContext message
@@ -44,9 +68,8 @@ And we would want the output to be:
 In the fairy framework, this is *super* easy to add.
 
 ```java
-@Obj
+@InjectableComponent
 @Command(value = "testfairy", permissionNode = "fairy.test")
-@CommandPresence(DefaultPresenceProvider.class)
 public class TestCommand extends BaseCommand {
 
     @Arg("name") 
