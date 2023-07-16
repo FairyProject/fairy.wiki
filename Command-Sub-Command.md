@@ -14,7 +14,7 @@ Lets say we have the "fairy" command, we wish the following sub-commands:
 
 We would have to create the following class:
 ```java
-@Obj
+@InjectableComponent
 @Command(value = "fairy", permissionNode = "fairy.test")
 @CommandPresence(DefaultPresenceProvider.class)
 public class TestCommand extends BaseCommand {
@@ -44,7 +44,7 @@ public class TestCommand extends BaseCommand {
 For moderate and more complex sub-commands, or sub-commands requiring sub-commands of their own, you may use the following syntax:
 
 ```java
-@Obj
+@InjectableComponent
 @Command(value = "fairy", permissionNode = "fairy.test")
 @CommandPresence(DefaultPresenceProvider.class)
 public class TestCommand extends BaseCommand {
@@ -79,7 +79,7 @@ public class TestCommand extends BaseCommand {
 
 For bigger and more complex sub-commands, or sub-commands requiring sub-commands of their own, you may use the following syntax:
 ```java
-@Obj
+@InjectableComponent
 @Command(value = "fairy", permissionNode = "fairy.test")
 @CommandPresence(DefaultPresenceProvider.class)
 public class TestCommand extends BaseCommand {
